@@ -147,7 +147,7 @@
     </objects>
     <resources>
         <image name="arrow.right" catalog="system" width="128" height="95"/>
-        <image name="loginLogo" width="250" height="125"/>
+        <image name="loginLogo" width="250" height="113"/>
         <image name="person.circle" catalog="system" width="128" height="123"/>
         <image name="qrcode.viewfinder" catalog="system" width="128" height="115"/>
         <systemColor name="secondaryLabelColor">
